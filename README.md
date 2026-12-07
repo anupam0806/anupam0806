@@ -4,6 +4,7 @@
 
 [![Zidio Portfolio](https://img.shields.io/badge/Zidio_Portfolio-Verified-0A66C2?style=flat-square&logo=googlechrome&logoColor=white)](https://zidio.in/p/6a7c4475388c22d168757891)
 [![Email](https://img.shields.io/badge/Email-anupamgarai06%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:anupamgarai06@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anupam-garai-90a918308/)
 ![Status](https://img.shields.io/badge/Status-Open_to_Internships_%26_Junior_Roles-2EA44F?style=flat-square)
 
 ---
@@ -21,7 +22,7 @@ I am a Computer Science & Engineering undergraduate at **JIS University** buildi
 
 ### Featured Projects
 
-| Project | Description | Tech Stack |
+| Project | Summary | Stack |
 | :--- | :--- | :--- |
 | **[intellmeet](https://github.com/anupam0806/intellmeet)** | Real-time video meeting web app with AI-written meeting summaries and automated task tracking. | React 19, TypeScript, Vite, Node.js, Express, Tailwind CSS, Docker, Vitest |
 | **[project-loop](https://github.com/anupam0806/project-loop)** | AI-powered Voice of Customer (VoC) analytics platform with automated feedback classification, semantic search (`pgvector`), RAG Q&A, and trend reporting. | Next.js 14, React, TypeScript, Prisma, PostgreSQL, Tailwind CSS, Playwright |
@@ -30,47 +31,32 @@ I am a Computer Science & Engineering undergraduate at **JIS University** buildi
 
 ### Tech Stack
 
-**Languages**
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-
-**Frontend**
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-**Backend & Databases**
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-**Testing & DevOps**
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+| Category | Technologies |
+| :--- | :--- |
+| **Frontend** | React, Next.js, TypeScript, JavaScript, Tailwind CSS, HTML, CSS |
+| **Backend** | Node.js, Express, REST APIs, Prisma ORM |
+| **Databases & Search** | PostgreSQL, `pgvector`, MySQL, SQL |
+| **Languages** | TypeScript, JavaScript, Python, Java, C++ |
+| **Testing & DevOps** | Vitest, Playwright, Docker, Git, GitHub |
 
 ---
 
-### Credentials & Recognition
+### GitHub Activity
 
-- **Zidio Verified Candidate — Top Performer & Mentor Endorsed** *(100/100 Recruiter Trust Score signals verified)* — Verified Experience, Internship, and Training credentials viewable on [Zidio Portfolio](https://zidio.in/p/6a7c4475388c22d168757891).
+![GitHub Streak](https://streak-stats.demolab.com?user=anupam0806&theme=tokyonight&hide_border=true)
 
 ---
 
-### Education
+### Credentials & Highlights
 
-- **JIS University** — B.Tech in Computer Science and Engineering *(Aug 2024 – Present)*
+- **B.Tech in Computer Science & Engineering** — JIS University
+- **Full-Stack Web Development & AI Engineering** — Verified Experience, Internship, and Training credentials viewable on [Zidio Portfolio](https://zidio.in/p/6a7c4475388c22d168757891).
 
 ---
 
 ### Open To
 
-Currently open to **Full-Stack, Backend, and AI Engineering internships or junior roles** (Kolkata / Remote).
-Connect via [Zidio Portfolio](https://zidio.in/p/6a7c4475388c22d168757891) or [Email](mailto:anupamgarai06@gmail.com).
+- **Internships & Junior Roles:** Full-Stack Developer, Frontend Developer, Backend Developer, or AI/ML Engineering Intern.
+- **Collaborations:** Open-source developer tools, SaaS products, and AI-enabled web applications.
+
+Connect via [LinkedIn](https://www.linkedin.com/in/anupam-garai-90a918308/), [Zidio Portfolio](https://zidio.in/p/6a7c4475388c22d168757891), or [Email](mailto:anupamgarai06@gmail.com).
