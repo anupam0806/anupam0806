@@ -1,22 +1,23 @@
 ## Hi, I'm Anupam Garai
+**B.Tech CSE @ JIS University · Software Developer**
 
-**B.Tech CSE @ JIS University · Full-Stack Web & AI Developer**
-
-[![Zidio Portfolio](https://img.shields.io/badge/Zidio_Portfolio-Verified-0A66C2?style=flat-square&logo=googlechrome&logoColor=white)](https://zidio.in/p/6a7c4475388c22d168757891)
-[![Email](https://img.shields.io/badge/Email-anupamgarai06%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:anupamgarai06@gmail.com)
+[![Zidio Portfolio](https://img.shields.io/badge/Zidio_Portfolio-0F172A?style=flat-square)](https://zidio.in/p/6a7c4475388c22d168757891)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anupam-garai-90a918308/)
-![Status](https://img.shields.io/badge/Status-Open_to_Internships_%26_Junior_Roles-2EA44F?style=flat-square)
 
 ---
 
-### About Me
+### About
 
-I am a Computer Science & Engineering undergraduate at **JIS University** building production-minded full-stack web applications and AI-powered developer tools. I focus on clean architecture, end-to-end type safety, and reliable testing.
+- **Education:** B.Tech in Computer Science & Engineering at JIS University (Bankura, West Bengal, India)
+- **Focus:** Full-stack web applications, AI-powered workflows, and real-time collaborative systems
+- **Availability:** Open to software engineering, full-stack, and AI internships & developer roles
 
-- **Full-Stack Web Apps:** Designing responsive UIs with React, Next.js, TypeScript, and Tailwind CSS.
-- **AI & RAG Workflows:** Implementing semantic search (`pgvector`), automated classification, and retrieval-augmented Q&A pipelines.
-- **Backend & Data Engineering:** Building scalable REST APIs and schemas with Node.js, Express, Prisma, PostgreSQL, and MySQL.
-- **Quality & Containerization:** Writing unit and end-to-end tests with Vitest and Playwright, and containerizing services with Docker.
+---
+
+### Currently Building
+
+- **[intellmeet](https://github.com/anupam0806/intellmeet)** — Real-time video conferencing with live transcription, AI-generated summaries, and action-item extraction.
+- **[project-loop](https://github.com/anupam0806/project-loop)** — Voice of Customer (VoC) analytics platform with automated feedback classification, semantic search, RAG Q&A, and executive reporting.
 
 ---
 
@@ -45,12 +46,3 @@ I am a Computer Science & Engineering undergraduate at **JIS University** buildi
 
 - **B.Tech in Computer Science & Engineering** — JIS University
 - **Full-Stack Web Development & AI Engineering** — Verified Experience, Internship, and Training credentials viewable on [Zidio Portfolio](https://zidio.in/p/6a7c4475388c22d168757891).
-
----
-
-### Open To
-
-- **Internships & Junior Roles:** Full-Stack Developer, Frontend Developer, Backend Developer, or AI/ML Engineering Intern.
-- **Collaborations:** Open-source developer tools, SaaS products, and AI-enabled web applications.
-
-Connect via [LinkedIn](https://www.linkedin.com/in/anupam-garai-90a918308/), [Zidio Portfolio](https://zidio.in/p/6a7c4475388c22d168757891), or [Email](mailto:anupamgarai06@gmail.com).
