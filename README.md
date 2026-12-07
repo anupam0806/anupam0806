@@ -36,7 +36,7 @@ I am a Computer Science & Engineering undergraduate at **JIS University** buildi
 | **Frontend** | React, Next.js, TypeScript, JavaScript, Tailwind CSS, HTML, CSS |
 | **Backend** | Node.js, Express, REST APIs, Prisma ORM |
 | **Databases & Search** | PostgreSQL, `pgvector`, MySQL, SQL |
-| **Languages** | TypeScript, JavaScript, Python, Java, C++ |
+| **Languages** | TypeScript, JavaScript, Python, Java, PHP |
 | **Testing & DevOps** | Vitest, Playwright, Docker, Git, GitHub |
 
 ---
