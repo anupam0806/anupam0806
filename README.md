@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Anupam Garai
 
-<!--
-**anupam0806/anupam0806** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer focused on TypeScript, modern web applications, and AI-powered productivity tools.
 
-Here are some ideas to get you started:
+#### Featured Work
+- **[intellmeet](https://github.com/anupam0806/intellmeet)** — A web app for video meetings with AI-written summaries and task tracking.
+- **[project-loop](https://github.com/anupam0806/project-loop)** — AI-powered Voice of Customer (VoC) analytics platform with automated feedback classification, semantic search, RAG Q&A, and trend reporting.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Core Stack
+TypeScript · JavaScript · PHP · React · Next.js · Node.js · Express · Tailwind CSS · Prisma · PostgreSQL · Docker · Vitest · Playwright
+
+#### Connect
+- Email: anupamgarai06@gmail.com
