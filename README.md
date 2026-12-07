@@ -1,23 +1,19 @@
 ## Hi, I'm Anupam Garai
+
 **B.Tech CSE @ JIS University · Software Developer**
 
-[![Zidio Portfolio](https://img.shields.io/badge/Zidio_Portfolio-0F172A?style=flat-square)](https://zidio.in/p/6a7c4475388c22d168757891)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anupam-garai-90a918308/)
+[Zidio Portfolio](https://zidio.in/p/6a7c4475388c22d168757891) · [LinkedIn](https://www.linkedin.com/in/anupam-garai-90a918308/) · [Email](mailto:anupamgarai06@gmail.com) · *Open to Internships & Roles*
 
 ---
 
-### About
+### About Me
 
-- **Education:** B.Tech in Computer Science & Engineering at JIS University (Bankura, West Bengal, India)
-- **Focus:** Full-stack web applications, AI-powered workflows, and real-time collaborative systems
-- **Availability:** Open to software engineering, full-stack, and AI internships & developer roles
+Computer Science & Engineering undergraduate at **JIS University** building production-minded software across web applications, backend systems, data analytics, and AI-powered tools. Focused on clean architecture, end-to-end type safety, and reliable testing.
 
----
-
-### Currently Building
-
-- **[intellmeet](https://github.com/anupam0806/intellmeet)** — Real-time video conferencing with live transcription, AI-generated summaries, and action-item extraction.
-- **[project-loop](https://github.com/anupam0806/project-loop)** — Voice of Customer (VoC) analytics platform with automated feedback classification, semantic search, RAG Q&A, and executive reporting.
+- **Web Applications:** Designing responsive interfaces with React, Next.js, TypeScript, and Tailwind CSS.
+- **Backend & Data Engineering:** Building scalable REST APIs and relational schemas with Node.js, Express, Prisma, PostgreSQL, and MySQL.
+- **AI & RAG Workflows:** Implementing semantic search (`pgvector`), automated classification, and retrieval-augmented Q&A pipelines.
+- **Quality & Containerization:** Writing unit and end-to-end tests with Vitest and Playwright, and containerizing services with Docker.
 
 ---
 
@@ -45,4 +41,13 @@
 ### Credentials & Highlights
 
 - **B.Tech in Computer Science & Engineering** — JIS University
-- **Full-Stack Web Development & AI Engineering** — Verified Experience, Internship, and Training credentials viewable on [Zidio Portfolio](https://zidio.in/p/6a7c4475388c22d168757891).
+- **Software Development & Data Analytics** — Verified Experience, Internship, and Training credentials viewable on [Zidio Portfolio](https://zidio.in/p/6a7c4475388c22d168757891).
+
+---
+
+### Open To
+
+- **Internships & Junior Roles:** Software Engineering, Full-Stack, Backend, Data Analytics, or AI/ML Engineering roles.
+- **Collaborations:** Open-source developer tools, SaaS products, and practical software applications.
+
+Connect via [LinkedIn](https://www.linkedin.com/in/anupam-garai-90a918308/), [Zidio Portfolio](https://zidio.in/p/6a7c4475388c22d168757891), or [Email](mailto:anupamgarai06@gmail.com).
