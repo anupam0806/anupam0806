@@ -41,12 +41,6 @@ I am a Computer Science & Engineering undergraduate at **JIS University** buildi
 
 ---
 
-### GitHub Activity
-
-![GitHub Streak](https://streak-stats.demolab.com?user=anupam0806&theme=tokyonight&hide_border=true)
-
----
-
 ### Credentials & Highlights
 
 - **B.Tech in Computer Science & Engineering** — JIS University
