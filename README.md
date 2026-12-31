@@ -45,9 +45,25 @@ Computer Science & Engineering undergraduate at **JIS University** building prod
 
 ---
 
-### Open To
+### Certifications & Achievements
 
-- **Internships & Junior Roles:** Software Engineering, Full-Stack, Backend, Data Analytics, or AI/ML Engineering roles.
-- **Collaborations:** Open-source developer tools, SaaS products, and practical software applications.
+#### Other Technical Courses / ICANN Learn
 
-Connect via [LinkedIn](https://www.linkedin.com/in/anupam-garai-90a918308/), [Zidio Portfolio](https://zidio.in/p/6a7c4475388c22d168757891), or [Email](mailto:anupamgarai06@gmail.com).
+| Course / Curriculum | Completion Date | Verification / Link | Notes |
+| :--- | :--- | :--- | :--- |
+| **102.1 Introduction to ICANN** | Dec 31, 2026 | [Course Link](https://learn.icann.org/#/online-courses/a56a9596-be13-4712-af2d-97ea1bde8a2d) | PDF certificate requires ICANN Learn login |
+| **602 DNS Fundamentals** | Dec 31, 2026 | [Course Link](https://learn.icann.org/#/online-courses/53780f75-d6c7-41c4-850f-e32e37f2b3de) | PDF certificate requires ICANN Learn login |
+| **102 Introduction to ICANN** (Curriculum) | Dec 31, 2026 | [Activity Link](https://learn.icann.org/#/profile/activity) | Requires ICANN Learn login |
+
+#### Android Development & Google Developer Badges
+
+- **Google Developer Profile:** [g.dev/anupam-garai162](https://g.dev/anupam-garai162) — **24 earned badges** (Google Developer Program premium tier)
+- **Highlighted Badges:**
+  - [Architecture Components](https://me.developers.google.com/badges/playlists/android/android-basics-compose-unit-4-pathway-1?u=anupam-garai162)
+  - Views in Compose
+  - Navigation in Jetpack Compose
+  - Adaptive layouts
+  - Room
+  - WorkManager
+  - DataStore
+  - Kotlin Fundamentals
