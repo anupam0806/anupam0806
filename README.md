@@ -55,6 +55,10 @@ Computer Science & Engineering undergraduate at **JIS University** building prod
 | **602 DNS Fundamentals** | Dec 31, 2026 | [Course Link](https://learn.icann.org/#/online-courses/53780f75-d6c7-41c4-850f-e32e37f2b3de) | PDF certificate requires ICANN Learn login |
 | **102 Introduction to ICANN** (Curriculum) | Dec 31, 2026 | [Activity Link](https://learn.icann.org/#/profile/activity) | Requires ICANN Learn login |
 | *103 ICANN Public Meetings for Newcomers* | Dec 31, 2026 | [Course Link](https://learn.icann.org/#/online-courses/62771624-5cf2-4ed3-83d8-1b17e2a2c6dc) | 100% Completed; PDF certificate requires ICANN Learn login |
+| *200.1 Visual Guide to the History of the Internet* | Dec 31, 2026 | [Catalog](https://learn.icann.org/#/catalog/cdeba557-caa3-4944-a823-e9e820fe4469) | 100% Completed (9m, 1 credit) |
+| *400 Cybersecurity Basics* (Curriculum: 400.1 & 400.3) | Dec 31, 2026 | [Catalog](https://learn.icann.org/#/catalog/cdeba557-caa3-4944-a823-e9e820fe4469) | 100% Completed (2 courses) |
+| *604 Root Server System (RSS) Essentials* | Dec 31, 2026 | [Catalog](https://learn.icann.org/#/catalog/cdeba557-caa3-4944-a823-e9e820fe4469) | 100% Completed (13m) |
+| *605 Introduction to Universal Acceptance (UA)* | Dec 31, 2026 | [Catalog](https://learn.icann.org/#/catalog/cdeba557-caa3-4944-a823-e9e820fe4469) | 100% Completed |
 #### Android Development & Google Developer Badges
 
 - **Google Developer Profile:** [g.dev/anupam-garai162](https://g.dev/anupam-garai162) — **24 earned badges** (Google Developer Program premium tier)
