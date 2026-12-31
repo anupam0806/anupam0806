@@ -54,7 +54,7 @@ Computer Science & Engineering undergraduate at **JIS University** building prod
 | **102.1 Introduction to ICANN** | Dec 31, 2026 | [Course Link](https://learn.icann.org/#/online-courses/a56a9596-be13-4712-af2d-97ea1bde8a2d) | PDF certificate requires ICANN Learn login |
 | **602 DNS Fundamentals** | Dec 31, 2026 | [Course Link](https://learn.icann.org/#/online-courses/53780f75-d6c7-41c4-850f-e32e37f2b3de) | PDF certificate requires ICANN Learn login |
 | **102 Introduction to ICANN** (Curriculum) | Dec 31, 2026 | [Activity Link](https://learn.icann.org/#/profile/activity) | Requires ICANN Learn login |
-
+| *103 ICANN Public Meetings for Newcomers* | Dec 31, 2026 | [Course Link](https://learn.icann.org/#/online-courses/62771624-5cf2-4ed3-83d8-1b17e2a2c6dc) | 100% Completed; PDF certificate requires ICANN Learn login |
 #### Android Development & Google Developer Badges
 
 - **Google Developer Profile:** [g.dev/anupam-garai162](https://g.dev/anupam-garai162) — **24 earned badges** (Google Developer Program premium tier)
